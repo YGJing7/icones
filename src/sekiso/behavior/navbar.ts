@@ -27,7 +27,7 @@ export const navbar = defineBehavior({
       props: { label: 'string' },
       present: state => !state.collection,
       attrs: (_state, part) => ({
-        ...external('https://github.com/antfu-collective/icones'),
+        ...external('https://github.com/YGJing7/icones'),
         'data-tooltip': part.props.label,
       }),
     }),
